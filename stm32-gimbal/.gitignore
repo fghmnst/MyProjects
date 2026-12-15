@@ -1,0 +1,5 @@
+# 本地构建与 Python 环境
+DDM_test/build/
+.venv/
+__pycache__/
+*.py[cod]
